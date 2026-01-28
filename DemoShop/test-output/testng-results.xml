@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[The actual heading isElectronicsthe expected heading isElectronics]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-23T20:54:08 IST" name="Default suite" finished-at="2025-12-23T20:54:17 IST" duration-ms="9310">
+    <groups>
+    </groups>
+    <test started-at="2025-12-23T20:54:08 IST" name="Default test" finished-at="2025-12-23T20:54:17 IST" duration-ms="9310">
+      <class name="com.qa.demoshop.testrunner.ElectronicsTestCase">
+        <test-method is-config="true" signature="browserSetUp()[pri:0, instance:com.qa.demoshop.testrunner.ElectronicsTestCase@2d1ef81a]" started-at="2025-12-23T20:54:08 IST" name="browserSetUp" finished-at="2025-12-23T20:54:16 IST" duration-ms="7645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.demoshop.testrunner.ElectronicsTestCase@2d1ef81a]" started-at="2025-12-23T20:54:16 IST" name="setup" finished-at="2025-12-23T20:54:17 IST" duration-ms="1097" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="VerifyTitle()[pri:0, instance:com.qa.demoshop.testrunner.ElectronicsTestCase@2d1ef81a]" started-at="2025-12-23T20:54:17 IST" name="VerifyTitle" finished-at="2025-12-23T20:54:17 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[The actual heading isElectronicsthe expected heading isElectronics]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- VerifyTitle -->
+        <test-method is-config="true" signature="teardownBrowser()[pri:0, instance:com.qa.demoshop.testrunner.ElectronicsTestCase@2d1ef81a]" started-at="2025-12-23T20:54:17 IST" name="teardownBrowser" finished-at="2025-12-23T20:54:17 IST" duration-ms="314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardownBrowser -->
+      </class> <!-- com.qa.demoshop.testrunner.ElectronicsTestCase -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
